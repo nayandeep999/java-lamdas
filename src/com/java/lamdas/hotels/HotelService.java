@@ -47,7 +47,7 @@ public class HotelService {
 	// to achieve this we must create our own functional interface
 	// and should add this functional interface as our filter function's parameter
 
-	public static List<Hotels> filterHotels(IFilterFunction filterFunc) {
+	public static List<Hotels> filterHotels(IFilterFunctionInterface filterFunc) {
 
 		List<Hotels> hotelsList = Hotels.createHotels();
 		List<Hotels> filteredHotels = new ArrayList<Hotels>();

@@ -12,7 +12,7 @@ public class Driver {
 		// System.out.println(hotelLessThan2000);
 
 		// using anonymous class
-		List<Hotels> outputUsingAC = HotelService.filterHotels(new IFilterFunction() {
+		List<Hotels> outputUsingAC = HotelService.filterHotels(new IFilterFunctionInterface() {
 
 			@Override
 			public boolean filter(Hotels hotel) {
